@@ -39,7 +39,7 @@ And at the bottom of the page a section for troubleshooting with some places tha
 ## Github repositories
 
 - [Blender](https://github.com/isabelleysseric/Reinforcement-Learning-Research-Project/tree/master/Modeling/Blender)
-- Collada](https://github.com/isabelleysseric/Reinforcement-Learning-Research-Project/tree/master/Modeling/Collada)
+- [Collada](https://github.com/isabelleysseric/Reinforcement-Learning-Research-Project/tree/master/Modeling/Collada)
 
 <br/>
 <br/>
