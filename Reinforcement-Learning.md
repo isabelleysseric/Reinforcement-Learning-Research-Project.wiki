@@ -55,6 +55,7 @@ And below you will find a section for troubleshooting with the installation of G
 <br/>
 <br/>
 
+
 ## Articles on AV and SIM
 
 *AV: Autonomous Vehicles  
@@ -68,6 +69,7 @@ And below you will find a section for troubleshooting with the installation of G
 
 <br/>
 <br/>
+
 
 ## Articles on Physics
 
@@ -90,6 +92,7 @@ And below you will find a section for troubleshooting with the installation of G
 <br/>
 
 ## Environments OpenAi Gym:
+
 OpenAI Gym is a toolkit for developing and compar ing reinforcement learning algorithms.  Here, a list of environments based on OpenAi Gym for vehicles.
 
 - [Gym-Ignition](https://robotology.github.io/gym-ignition/master/) is designed for repeatable results and allows parallel or headless mode simulation while providing commo n rigid body dynami cs utilities.
@@ -102,17 +105,18 @@ OpenAI Gym is a toolkit for developing and compar ing reinforcement learning alg
 <br/>
 <br/>
 
+
 ## Ressources
 
 <br/>
 
 **Web Sites**:  
 
-[OpenAI Gym](https://gym.openai.com/) 
-[ScenarIO and gym-ignition](https://robotology.github.io/gym-ignition/master/index.html)
-[Gym-Ignition environment](https://github.com/robotology/gym-ignition)  
-[Stable Baselines](https://stable-baselines.readthedocs.io/en/master/)  
-[OpenAI Spinning Up](https://spinningup.openai.com/en/latest/)  
+[OpenAI Gym](https://gym.openai.com/) <br/>
+[ScenarIO and gym-ignition](https://robotology.github.io/gym-ignition/master/index.html)<br/>
+[Gym-Ignition environment](https://github.com/robotology/gym-ignition)  <br/>
+[Stable Baselines](https://stable-baselines.readthedocs.io/en/master/)  <br/>
+[OpenAI Spinning Up](https://spinningup.openai.com/en/latest/)  <br/>
 
 <br/>
 
@@ -134,19 +138,19 @@ OpenAI Gym is a toolkit for developing and compar ing reinforcement learning alg
 
 **Courses: Deep Reinforcement Learning**:  
 
-[CS 285 | Deep Reinforcement Learning](http://rail.eecs.berkeley.edu/deeprlcourse/)  
-[OpenAI Spinning Up](https://spinningup.openai.com)  
-[Stable Baselines](https://stable-baselines.readthedocs.io)
-[OpenAI Gym](https://gym.openai.com)  
+[CS 285 | Deep Reinforcement Learning](http://rail.eecs.berkeley.edu/deeprlcourse/)  <br/>
+[OpenAI Spinning Up](https://spinningup.openai.com)  <br/>
+[Stable Baselines](https://stable-baselines.readthedocs.io)<br/>
+[OpenAI Gym](https://gym.openai.com)  <br/>
 
 <br/>
 
 **Courses: Advanced Topics in Learning and Decision Making**:  
 
 [CS 294-190 | Advanced topics in learning and decision making (Fall 2021)](https://sites.google.com/view/berkeley-cs294-190-fa21/home)
-- [DRL | Videos](https://www.youtube.com/playlist?list=PLwRJQ4m4UJjNymuBM9RdmB3Z9N5-0IlY0)
-- [RL and Language (Week 10)](https://sites.google.com/view/berkeley-cs294-190-fa21/week-10-rl-and-language)  
-[Learning to Win by Reading Manuals in a Monte-Carlo Framework](https://arxiv.org/abs/1401.5390) (30 April 2012) by S.R.K. Branavan, David Silver, Regina Barzilay 
+- [DRL | Videos](https://www.youtube.com/playlist?list=PLwRJQ4m4UJjNymuBM9RdmB3Z9N5-0IlY0)<br/>
+- [RL and Language (Week 10)](https://sites.google.com/view/berkeley-cs294-190-fa21/week-10-rl-and-language)  <br/>
+[Learning to Win by Reading Manuals in a Monte-Carlo Framework](https://arxiv.org/abs/1401.5390) (30 April 2012) by S.R.K. Branavan, David Silver, Regina Barzilay <br/>
 
 <br/>
 
