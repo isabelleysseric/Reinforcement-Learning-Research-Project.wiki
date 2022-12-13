@@ -112,11 +112,60 @@ OpenAI Gym is a toolkit for developing and compar ing reinforcement learning alg
 
 **Web Sites**:  
 
-[OpenAI Gym](https://gym.openai.com/) <br/>
+[OpenAI Gymm library](https://www.gymlibrary.dev/)<br/>
+[OpenAI Gymmnasium](https://gymnasium.farama.org/) <br/> 
+Environments: Atari, MuJoCo, Toy text, Classic control, Box2D, Third Party environments<br/>
+*Note*: Gymnasium is a maintained fork of OpenAI’s Gym library. <br/> 
+<br/>
 [ScenarIO and gym-ignition](https://robotology.github.io/gym-ignition/master/index.html)<br/>
 [Gym-Ignition environment](https://github.com/robotology/gym-ignition)  <br/>
 [Stable Baselines](https://stable-baselines.readthedocs.io/en/master/)  <br/>
+
 [OpenAI Spinning Up](https://spinningup.openai.com/en/latest/)  <br/>
+Environments: single-agent, Multi-Agent, External Agents and Applications like external simulators (Unity3D, Gazebo, ...)<br/>
+
+<br/>
+
+**Tutorials**: 
+
+[Solving Blackjack with Q-Learning](https://gymnasium.farama.org/tutorials/blackjack_tutorial/#) on Gymnasium Documentation <br/>
+[Handling Time Limits](https://gymnasium.farama.org/tutorials/handling_time_limits/) on Gymnasium Documentation <br/>
+[Implementing Custom Wrappers](https://gymnasium.farama.org/tutorials/implementing_custom_wrappers/) on Gymnasium Documentation <br/>
+[Training using REINFORCE for Mujoco](https://gymnasium.farama.org/tutorials/reinforce_invpend_gym_v26/#) on Gymnasium Documentation <br/>
+[Make your own custom environment](https://gymnasium.farama.org/tutorials/environment_creation/) on Gymnasium Documentation <br/>
+
+[Make your own custom environment](https://www.gymlibrary.dev/content/environment_creation/#) on Gymn Documentation <br/>
+[Vectorising your environments](https://www.gymlibrary.dev/content/vectorising/) on Gym Documentation <br/>
+
+[Reinforcement Learning (DQN) tutorial](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html#) on PyTorch tutorials. <br/>
+[Train a mario-Playing RL agent](https://pytorch.org/tutorials/intermediate/mario_rl_tutorial.html) on PyTorch tutorials. <br/>
+
+[Playing CartPole with the Actor-Critic Method](https://www.tensorflow.org/tutorials/reinforcement_learning/actor_critic) on TensorFlow Tutorials. <br/>
+[Agents is a library for reinforcement learning in TensorFlow](https://www.tensorflow.org/agents) on TensorFlow Tutorials. <br/>
+[0. Introduction to RL and Deep Q Networks](https://github.com/tensorflow/agents/blob/master/docs/tutorials/0_intro_rl.ipynb) on TensorFlow Tutorials. <br/>
+[1. Train a Deep Q Network with TF-Agents](https://github.com/tensorflow/agents/blob/master/docs/tutorials/1_dqn_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[2. Environment](https://github.com/tensorflow/agents/blob/master/docs/tutorials/2_environments_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[3. Policies](https://github.com/tensorflow/agents/blob/master/docs/tutorials/3_policies_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[4. Drivers](https://github.com/tensorflow/agents/blob/master/docs/tutorials/4_drivers_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[5. Replay Buffers](https://github.com/tensorflow/agents/blob/master/docs/tutorials/5_replay_buffers_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[6. REINFORCE agent](https://github.com/tensorflow/agents/blob/master/docs/tutorials/6_reinforce_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[7. SAC minitaur with the Actor-Learner API](https://github.com/tensorflow/agents/blob/master/docs/tutorials/7_SAC_minitaur_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[8. Networks](https://github.com/tensorflow/agents/blob/master/docs/tutorials/8_networks_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[9. DQN C51/Rainbow](https://github.com/tensorflow/agents/blob/master/docs/tutorials/9_c51_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[10. Checkpointer and PolicySaver](https://github.com/tensorflow/agents/blob/master/docs/tutorials/10_checkpointer_policysaver_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[Bandits tutorials](https://github.com/tensorflow/agents/blob/master/docs/tutorials/bandits_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[Introduction to Multi-Armed Bandits](https://github.com/tensorflow/agents/blob/master/docs/tutorials/intro_bandit.ipynb) on TensorFlow Tutorials. <br/>
+[A Tutorial on Multi-Armed Bandits with Per-Arm Features](https://github.com/tensorflow/agents/blob/master/docs/tutorials/per_arm_bandits_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+[Tutorial on Ranking in TF-Agents](https://github.com/tensorflow/agents/blob/master/docs/tutorials/ranking_tutorial.ipynb) on TensorFlow Tutorials. <br/>
+
+[Panda pick and place the cube in the bucket](https://github.com/robotology/gym-ignition/blob/master/examples/panda_pick_and_place.py) with OpenAI Gym robotics environments simulated in Ignition Gazebo. <br/>
+
+[Serving reinforcement learning policy models](https://docs.ray.io/en/master/ray-air/examples/rl_serving_example.html) on Ray RLlib Tutorials. <br/>
+[Hands-on RL with Ray’s RLlib](https://github.com/sven1977/rllib_tutorials/blob/main/ray_summit_2021/tutorial_notebook.ipynb) on Ray RLlib Tutorials. <br/>
+[Cartpole LSTM](https://github.com/ray-project/ray/blob/master/rllib/examples/cartpole_lstm.py) on Ray RLlib Tutorials. <br/>
+
+[Examples folder](https://github.com/ray-project/ray/tree/master/rllib/examples) on Ray RLlib Tutorials. <br/>
+
 
 <br/>
 
