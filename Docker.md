@@ -614,4 +614,22 @@ Call Stack (most recent call first):
 
 <br/>
 
+```diff 
+- PROBLEM 15: WARNING: apt does not have a stable CLI interface. Use with caution in scripts.  
+```
 
+[Link](https://askubuntu.com/questions/990823/apt-gives-unstable-cli-interface-warning)  
+
+**Problem**:  
+
+```shell
+run apt update
+```
+
+**Solution**: `apt` is for beautiful output on terminal but `apt-get` and `apt-cache` are for scripts  
+
+```shell
+run apt-get update
+```
+
+<br/>
