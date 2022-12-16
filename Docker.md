@@ -633,3 +633,44 @@ run apt-get update
 ```
 
 <br/>
+
+```diff 
+- PROBLEM 16: /bin/sh: 1: sudo: not found  
+```
+
+[Link](https://stackoverflow.com/questions/56249601/bin-sh-1-sudo-not-found-when-running-dockerfile)  
+
+**Problem**:  
+
+```shell
+sudo tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null
+```
+
+**Solution**: The Dockerfile already run as `root` during docker build so you don't need to use `sudo`.  
+
+```shell
+tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null
+```
+
+<br/>
+
+```diff 
+- PROBLEM 16:  
+```
+
+[Link]()  
+
+**Problem**:  
+
+```shell
+
+```
+
+**Solution**: 
+
+```shell
+
+```
+
+<br/>
+
