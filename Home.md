@@ -54,9 +54,11 @@ At the end of the tests, only Gazebo Ignition (Fortress Version) met our expecta
 
 *Stages*:
 
-* *Stage 1*: Research and analysis  
-* *Stage 2*: Testing  
-* *Stage 3*: Deployment
+* *Stage 0*: Setup environment & RL 1
+* *Stage 1*: Research and analysis & RL 2
+* *Stage 2*: Research and analysis & RL 3
+* *Stage 3*: Testing & RL 4 
+* *Stage 4*: Deployment & Documentation
 
 <br/>
 <br/>
